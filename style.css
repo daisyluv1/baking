@@ -1,0 +1,70 @@
+#parent{
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+position: absolute;
+background-color: whitesmoke;
+}
+#child1{
+    width: 40%;
+    height: 100%;
+    position: absolute;
+    background-image: url(img/foreststud.jpg);
+    background-size: cover;
+    background-position-x: center;
+}
+#grandchild{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: rgba(0, 0, 0, 0.5);
+}
+#child2{
+    height: 60%;
+    width: 30%;
+    position: absolute;
+    background-color: white;
+    margin-left: 55%;
+    margin-top: 10%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px gray;
+}
+.move{
+    margin-left: 6%;
+    margin-top: 5%;
+}
+.ph{
+    width: 85%;
+    padding: 4%;
+}
+.pass{
+width: 85%;
+margin-top: 5%;
+padding: 4%;
+}
+.for{
+text-decoration: none;
+color: blue;
+border: 0;
+}
+.log{
+width: 94%;
+padding: 4%;
+color: white;
+background-color: blue;
+border: 0;
+}
+.new{
+    width: 93%;
+    padding: 4%;
+    color: white;
+    background-color: rgb(11, 198, 11);
+    border: 0;
+}
+body{
+    font-family: calibri;
+}
+.face{
+    
+}
